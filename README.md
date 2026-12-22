@@ -5,12 +5,20 @@
 - 🎹 Nas horas vagas: música, séries e animes
 
 <div align="center">
-  <a href="https://github.com/StheffanySilva">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=StheffanySilva&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_rank=true" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/StheffanySilva">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=StheffanySilva&layout=donut&langs_count=7&theme=midnight-purple&hide=html" alt="Most Used Languages" />
-  </a>
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://github.com/StheffanySilva">
+          <img height="140" src="https://github-readme-stats.vercel.app/api?username=StheffanySilva&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_rank=true&hide=stars,prs,issues,contribs&hide_border=true&custom_title=GitHub%20Stats" alt="GitHub Stats" />
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://github.com/StheffanySilva">
+          <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=StheffanySilva&layout=compact&langs_count=7&theme=midnight-purple&hide=html&hide_border=true&card_width=350" alt="Most Used Languages" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ## 🛠️ Tecnologias e ferramentas
