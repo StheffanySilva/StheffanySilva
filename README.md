@@ -1,7 +1,7 @@
 ## Olá 👋, eu sou a Stheffany Silva!
 
 - 🛠 **Analista de Testes / QA** focada em qualidade de software, validação de fluxos e automação
-- 🔎 Atuando com automação web/API, cenários em **BDD (Gherkin)** e boas práticas de teste
+- 🎭 Atuando com automação web/API (**Playwright**), cenários em **BDD (Gherkin)** e boas práticas de teste
 - 🎹 Nas horas vagas: música, séries e animes
 
 <div align="center">
@@ -9,12 +9,12 @@
     <tr>
       <td align="center" valign="middle">
         <a href="https://github.com/StheffanySilva">
-          <img height="140" src="https://github-stats-extended.vercel.app/api?username=StheffanySilva&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_rank=true&hide=stars,prs,issues,contribs&hide_border=true&custom_title=GitHub%20Stats" alt="GitHub Stats" />
+          <img height="140" src="https://github-stats-extended.vercel.app/api?username=StheffanySilva&show_icons=true&theme=midnight-purple&include_all_commits=true&hide_rank=true&hide=stars,prs,issues,contribs&hide_border=true&custom_title=GitHub%20Stats&cache_seconds=1800" alt="GitHub Stats" />
         </a>
       </td>
       <td align="center" valign="middle">
         <a href="https://github.com/StheffanySilva">
-          <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=StheffanySilva&layout=compact&langs_count=7&theme=midnight-purple&hide=html&hide_border=true&card_width=350" alt="Most Used Languages" />
+          <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=StheffanySilva&layout=compact&langs_count=7&theme=midnight-purple&hide=html&hide_border=true&card_width=350&cache_seconds=1800" alt="Most Used Languages" />
         </a>
       </td>
     </tr>
@@ -44,7 +44,8 @@
 <br>
 
 <div align="center">
-  <p><b>Gestão & Ambientes</b></p>
+  <p><b>Gestão, CI/CD & Ambientes</b></p>
+  <img align="center" alt="GitLab" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg">
   <img align="center" alt="Jira" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original-wordmark.svg">
   <img align="center" alt="Trello" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain-wordmark.svg">
   <img align="center" alt="VSCode" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
@@ -54,11 +55,11 @@
 
 ## 📌 O que você encontra por aqui
 
-- 🤖 Estudos e projetos de automação de testes E2E (web)
+- 🤖 Estudos e projetos de automação de testes E2E (web) com **Playwright**
 - 🔌 Testes de API automatizados
-- 📝 Documentação de QA e cenários em BDD
+- 📝 Documentação de QA e cenários em **BDD (Gherkin)**
 
-##
+<br>
 
 <div align="center">
   <a href="mailto:stheffany.gabtielle@gmail.com">
@@ -69,8 +70,7 @@
   </a>
 </div>
 
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/StheffanySilva/StheffanySilva/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Snake animation">
-  <img src="https://raw.githubusercontent.com/StheffanySilva/StheffanySilva/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Snake animation">
+  <img src="https://raw.githubusercontent.com/StheffanySilva/StheffanySilva/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Snake animation (dark)">
+  <img src="https://raw.githubusercontent.com/StheffanySilva/StheffanySilva/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Snake animation (light)">
 </div>
