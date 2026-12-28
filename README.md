@@ -69,8 +69,8 @@
   </a>
 </div>
 
-##
 
 <div align="center">
-  <img src="https://github.com/StheffanySilva/StheffanySilva/blob/output/github-contribution-grid-snake.svg" alt="Snake animation">
+  <img src="https://raw.githubusercontent.com/StheffanySilva/StheffanySilva/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="Snake animation">
+  <img src="https://raw.githubusercontent.com/StheffanySilva/StheffanySilva/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="Snake animation">
 </div>
